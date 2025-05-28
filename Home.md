@@ -1,4 +1,4 @@
-### **Zero Trust Model – Refined Notes**
+### **Zero Trust Model**
 
 **Definition**:
 The **Zero Trust Model** is a security framework based on the principle of “never trust, always verify.” It assumes no user, device, or application—whether inside or outside the network—is trustworthy by default.
